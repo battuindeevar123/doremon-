@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Doraemon",
+  "description": "An interactive Doraemon playground with a beautiful green meadow theme. Tap Doraemon to see his funny expressions and hear hilarious sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
